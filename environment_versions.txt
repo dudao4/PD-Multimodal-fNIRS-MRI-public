@@ -1,0 +1,15 @@
+Python 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.15.3
+statsmodels==0.15.0
+mne==1.9.0
+nibabel==5.3.2
+SimpleITK==2.5.7
+antspyx==not installed
+matplotlib==3.10.0
+Pillow==13.0.0
+python-docx==1.2.0
+openpyxl==3.1.5
+scikit-learn==1.5.1
+nilearn==not installed

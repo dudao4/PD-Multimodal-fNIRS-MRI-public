@@ -1,0 +1,8 @@
+node_idx,roi
+0,PFC_R
+1,PFC_L
+2,Motor_R
+3,Motor_L
+4,Parietal_R
+5,Parietal_L
+6,Occipital
